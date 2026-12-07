@@ -1,0 +1,25 @@
+# Core
+numpy
+pandas
+scipy
+tqdm
+joblib
+
+# Data access
+datasets
+huggingface_hub
+
+# Images and features
+Pillow
+scikit-image
+ImageHash
+
+# Machine learning
+scikit-learn
+torch
+torchvision
+transformers   # CLIPSeg, used only in evaluate_lizard_masking.py
+
+# Plotting
+matplotlib
+seaborn
