@@ -23,3 +23,5 @@ transformers   # CLIPSeg, used only in evaluate_lizard_masking.py
 # Plotting
 matplotlib
 seaborn
+
+#deployment libs
