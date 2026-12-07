@@ -1,0 +1,26 @@
+{
+    "model": "LinearSVC",
+    "feature_extractor": "HOG",
+    "image_size": [
+        128,
+        128
+    ],
+    "orientations": 9,
+    "pixels_per_cell": [
+        8,
+        8
+    ],
+    "cells_per_block": [
+        2,
+        2
+    ],
+    "block_norm": "L2-Hys",
+    "class_weight": "balanced",
+    "best_C": 0.01,
+    "random_state": 42,
+    "label_mapping": {
+        "0": "Real",
+        "1": "AI-generated"
+    },
+    "selected_metric": "validation_macro_f1"
+}

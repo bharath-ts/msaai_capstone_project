@@ -1,0 +1,23 @@
+{
+    "experiment": "HOG feature scaling comparison",
+    "baseline_model": "LinearSVC",
+    "comparison_model": "StandardScaler + LinearSVC",
+    "baseline_C": 0.01,
+    "scaled_model_best_C": 0.001,
+    "C_candidates": [
+        0.001,
+        0.01,
+        0.1,
+        1.0,
+        10.0
+    ],
+    "class_weight": "balanced",
+    "max_iter": 20000,
+    "random_state": 42,
+    "feature_dimensions": 8100,
+    "training_samples": 8502,
+    "test_samples": 1498,
+    "scaler_fit": "Training data only during validation; train + validation for final model",
+    "model_selection_metric": "validation_macro_f1",
+    "test_used_for_model_selection": false
+}

@@ -1,0 +1,26 @@
+{
+    "model": "ResNet-18",
+    "pretrained_weights": "ImageNet",
+    "image_size": 128,
+    "batch_size": 16,
+    "frozen_epochs": 4,
+    "finetune_epochs": 6,
+    "best_epoch": 8,
+    "best_validation_macro_f1": 0.8171893683283036,
+    "training_samples": 7056,
+    "validation_samples": 1446,
+    "test_samples": 1498,
+    "training_time_minutes": 53.795132199923195,
+    "class_weights": [
+        3.5,
+        0.5833333333333334
+    ],
+    "accuracy": 0.9092122830440588,
+    "precision_ai": 0.9442724458204335,
+    "recall_ai": 0.9501557632398754,
+    "recall_real": 0.6635514018691588,
+    "f1_ai": 0.9472049689440993,
+    "macro_f1": 0.8116977225672878,
+    "roc_auc": 0.9259178385302937,
+    "average_precision": 0.9851346938994667
+}

@@ -1,0 +1,14 @@
+{
+    "threshold": -0.16884778935590017,
+    "accuracy": 0.746995994659546,
+    "precision_ai": 0.8818565400843882,
+    "recall_ai": 0.8138629283489096,
+    "recall_real": 0.34579439252336447,
+    "f1_ai": 0.8464965573106521,
+    "macro_f1": 0.5636657359608289,
+    "roc_auc": 0.6361727370658281,
+    "best_C": 0.01,
+    "training_samples": 8502,
+    "test_samples": 1498,
+    "threshold_selection_metric": "macro_f1"
+}

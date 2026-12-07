@@ -1,0 +1,47 @@
+{
+    "experiment": "HOG + Linear SVM robustness evaluation",
+    "model_path": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\results\\hog_svm\\models\\hog_linear_svm.joblib",
+    "baseline_predictions_path": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\results\\hog_svm\\test_predictions.csv",
+    "test_metadata_path": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\data\\processed\\sampled_10k\\sample_metadata.csv",
+    "test_samples": 1498,
+    "hog_features": 8100,
+    "image_size": [
+        128,
+        128
+    ],
+    "orientations": 9,
+    "pixels_per_cell": [
+        8,
+        8
+    ],
+    "cells_per_block": [
+        2,
+        2
+    ],
+    "block_norm": "L2-Hys",
+    "transform_sqrt": true,
+    "jpeg_qualities": [
+        90,
+        70,
+        50
+    ],
+    "resize_sizes": [
+        256
+    ],
+    "blur_radii": [
+        1.0,
+        2.0
+    ],
+    "brightness_factors": [
+        0.8,
+        1.2
+    ],
+    "contrast_factors": [
+        0.8,
+        1.2
+    ],
+    "model_retrained": false,
+    "test_used_for_model_selection": false,
+    "baseline_parity_required": true,
+    "decision_rule": "model.predict(X); no manual 0.5 threshold"
+}

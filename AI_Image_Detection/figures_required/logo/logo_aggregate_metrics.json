@@ -1,0 +1,25 @@
+{
+    "evaluation": "ResNet-18 leave-one-generator-out",
+    "completed_folds_in_this_run": 6,
+    "metric_mean_across_folds": {
+        "accuracy": 0.7620716510903427,
+        "precision_ai": 0.7285475647667585,
+        "recall_ai": 0.8317757009345795,
+        "recall_real": 0.6923676012461059,
+        "f1_ai": 0.7707029038310097,
+        "macro_f1": 0.7589116778451928,
+        "roc_auc": 0.8617928785629022,
+        "average_precision": 0.8594778226184081
+    },
+    "metric_std_across_folds": {
+        "accuracy": 0.06098832033784679,
+        "precision_ai": 0.019084810536821015,
+        "recall_ai": 0.16243947790218277,
+        "recall_real": 0.05027799968916877,
+        "f1_ai": 0.08651153360561584,
+        "macro_f1": 0.061164362100989175,
+        "roc_auc": 0.07848860380964433,
+        "average_precision": 0.08021371389690148
+    },
+    "note": "Each fold tests real images plus one held-out AI generator. Fold metrics are averaged equally across held-out generators."
+}
