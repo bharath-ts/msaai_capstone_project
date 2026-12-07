@@ -1,0 +1,37 @@
+{
+    "model": "ResNet-18",
+    "checkpoint": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\results\\resnet18\\models\\resnet18_best.pth",
+    "best_epoch": 8,
+    "image_size": 128,
+    "batch_size": 16,
+    "device": "cpu",
+    "threshold": 0.5,
+    "test_samples": 1498,
+    "real_samples": 214,
+    "ai_samples": 1284,
+    "conditions": [
+        "original",
+        "jpeg_q90",
+        "jpeg_q70",
+        "jpeg_q50",
+        "resize_256",
+        "blur_1",
+        "blur_2",
+        "brightness_0.8",
+        "brightness_1.2",
+        "contrast_0.8",
+        "contrast_1.2"
+    ],
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "baseline_file": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\results\\hog_svm\\test_predictions.csv",
+    "test_samples": 1498,
+    "image_ids_match": true,
+    "generator_order_match": true,
+    "ground_truth_labels_match": true,
+    "predicted_labels_match": true,
+    "decision_scores_match": true,
+    "score_max_absolute_difference": 0.0,
+    "score_atol": 1e-06,
+    "score_rtol": 1e-06,
+    "parity_passed": true
+}

@@ -1,0 +1,37 @@
+{
+    "model": "Custom CNN",
+    "checkpoint": "D:\\Masters\\C10_AAI_590_Capstone Project\\AIImageDetection\\results\\custom_cnn\\models\\custom_cnn_best.pth",
+    "input_size": [
+        128,
+        128
+    ],
+    "batch_size": 16,
+    "device": "cpu",
+    "threshold": 0.5,
+    "normalization_mean": [
+        0.5,
+        0.5,
+        0.5
+    ],
+    "normalization_std": [
+        0.5,
+        0.5,
+        0.5
+    ],
+    "interpolation": "BILINEAR",
+    "test_samples": 1498,
+    "conditions": [
+        "original",
+        "jpeg_q90",
+        "jpeg_q70",
+        "jpeg_q50",
+        "resize_256",
+        "blur_1",
+        "blur_2",
+        "brightness_0.8",
+        "brightness_1.2",
+        "contrast_0.8",
+        "contrast_1.2"
+    ],
+    "preprocessing": "RGB conversion -> image transformation -> Resize 128x128 BILINEAR -> ToTensor -> Normalize(mean=0.5, std=0.5)"
+}

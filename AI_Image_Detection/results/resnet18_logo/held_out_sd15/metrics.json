@@ -1,0 +1,28 @@
+{
+    "held_out_generator": "sd15",
+    "test_samples": 428,
+    "real_test_samples": 214,
+    "held_out_ai_test_samples": 214,
+    "test_loss": 1.1489006707044405,
+    "threshold": 0.5,
+    "accuracy": 0.6635514018691588,
+    "precision_ai": 0.71875,
+    "recall_ai": 0.5373831775700935,
+    "recall_real": 0.7897196261682243,
+    "f1_ai": 0.6149732620320856,
+    "macro_f1": 0.6581090376550469,
+    "roc_auc": 0.7457856581360817,
+    "average_precision": 0.7585122195491653,
+    "best_epoch": 9,
+    "best_validation_macro_f1": 0.8613349449368788,
+    "training_time_minutes": 1323.0863650242488,
+    "training_samples": 6048,
+    "validation_samples": 1239,
+    "included_generators": [
+        "sdxl",
+        "flux_schnell",
+        "kandinsky22",
+        "pixart_sigma",
+        "wuerstchen"
+    ]
+}

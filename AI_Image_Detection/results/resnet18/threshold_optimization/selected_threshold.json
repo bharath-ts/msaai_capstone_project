@@ -1,0 +1,6 @@
+{
+    "selected_threshold": 0.38,
+    "selection_metric": "validation_macro_f1",
+    "validation_macro_f1": 0.8204388626118736,
+    "original_threshold": 0.5
+}
